@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "announcement": {
+    "id": "welcome-v102",
+    "enabled": false,
+    "title": "Pengumuman Dhimz Launcher",
+    "markdown": "Tulis isi pengumuman Anda di sini, lalu ubah `enabled` menjadi `true` dan ganti `id` agar tampil di semua pengguna v1.0.2+.",
+    "action_label": "Lihat Rilis",
+    "action_url": "https://github.com/dhimzman/dhimz-launcher-releases/releases",
+    "min_version_code": 100003,
+    "expires_at": "2027-12-31"
+  },
+  "remote_theme": {
+    "id": "christmas-2026",
+    "version": 1,
+    "enabled": false,
+    "name": "Tema Natal",
+    "description": "Tema musiman Natal dengan aksen merah hangat dan efek salju ringan 24 FPS.",
+    "accent_hex": "#D9383A",
+    "accent_light_hex": "#B71C1C",
+    "effect": "snow",
+    "background_url": "",
+    "background_sha256": "",
+    "background_size_bytes": 0,
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-31"
+  }
+}

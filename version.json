@@ -1,25 +1,26 @@
 {
-  "code": 100002,
-  "version": "1.0.1",
-  "created_at": "2026-12-25T21:00:00Z",
+  "code": 100003,
+  "version": "1.0.2",
+  "created_at": "2026-12-25T23:00:00Z",
   "default_cloud_drive": null,
   "cloud_drives": [],
   "files": [
     {
-      "file_name": "DhimzLauncher-1.0.1-arm64-v8a.apk",
-      "uri": "https://github.com/dhimzman/dhimz-launcher-releases/releases/download/v1.0.1/DhimzLauncher-1.0.1-arm64-v8a.apk",
+      "file_name": "DhimzLauncher-1.0.2-arm64-v8a.apk",
+      "uri": "https://github.com/dhimzman/dhimz-launcher-releases/releases/download/v1.0.2/DhimzLauncher-1.0.2-arm64-v8a.apk",
       "arch": "arm64",
-      "size": 175027024
+      "size": 175068079,
+      "sha256": "4ED6E135666248C343FDF6F762806A5ADE0B0311E1B53B888C6B76E2B06A1C5C"
     }
   ],
   "default_body": {
     "language": "en",
-    "markdown": "### Dhimz Launcher v1.0.1\n1. Fixed HotSpot JVM startup crash on Java 17, 21, and 25.\n2. Added bidirectional Auto-Java switching across Minecraft versions.\n3. Added real Cool mode with CPU thread caps, thermal window control, and optional options.txt sync.\n4. Added 1-tap Home shortcuts for Manage Mods, Modrinth/CurseForge, and Modpacks.\n5. Reduced APK size losslessly to 166.92 MiB with all 4 JREs and 7 renderers intact."
+    "markdown": "### Dhimz Launcher v1.0.2\n1. Fixed CurseForge 403 search error automatically across all regions without requiring an API key.\n2. Eliminated launcher idle overheating by converting the 3D character preview to lazy 30/12/0 FPS scheduling, removing per-frame GL error stalls, and dropping continuous 120Hz menu loops.\n3. Added Dhimz Engine Boost (per-mode JVM agent + LWJGL NoChecks + background thread caps + MobileGlues & Sodium/EntityCulling/ImmediatelyFast config tuning, anti-cheat safe).\n4. Upgraded Cool mode with 60Hz display lock, Android hardware thermal status monitoring, 60% render scale, and 3-core JVM cap.\n5. Added in-app APK updater with progress bar and SHA-256 verification, live announcements, and OTA seasonal themes from GitHub."
   },
   "bodies": [
     {
       "language": "in",
-      "markdown": "### Dhimz Launcher v1.0.1\n1. Perbaikan crash startup JVM di Java 17, 21, dan 25 serta tambahan tombol Reset Safe Boot.\n2. Deteksi Java otomatis dua arah saat berpindah versi Minecraft (26.2, 1.21, 1.20, hingga 1.16).\n3. Mode Adem nyata dengan pembatasan thread GC/JIT/CPU, Sustained Performance, dan sinkronisasi options.txt opsional.\n4. Akses cepat 1 ketuk dari Beranda ke Kelola Mod (impor .jar tanpa file manager luar), Modrinth/CurseForge, dan Modpack.\n5. Kompresi APK lossless menjadi 166.92 MiB tanpa menghapus runtime Java maupun renderer."
+      "markdown": "### Dhimz Launcher v1.0.2\n1. Perbaikan error 403 CurseForge otomatis tanpa perlu API key (Modrinth dan CurseForge sama-sama aktif).\n2. Perbaikan panas saat diam di menu launcher (preview karakter 3D dibuat lazy 30/12/0 FPS, hapus stall glGetError per frame, dan hentikan loop 120Hz di menu).\n3. Penambahan Dhimz Engine Boost per mode (agent prioritas thread JVM, batas thread latar, LWJGL NoChecks, tuning MobileGlues, dan konfigurasi otomatis Sodium/EntityCulling/ImmediatelyFast yang aman di server besar).\n4. Peningkatan Mode Adem dengan kunci layar 60Hz, sensor thermal guard Android, skala resolusi 60%, batas 3 core JVM, dan batas FPS stabil.\n5. Pembaruan APK langsung di dalam aplikasi dengan progress bar dan verifikasi SHA-256, ditambah sistem pengumuman live dan tema event OTA tanpa rilis APK baru."
     }
   ]
 }
